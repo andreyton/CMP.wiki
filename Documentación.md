@@ -21,6 +21,19 @@ Diagrama general con los principales requisitos funcionales, se especifica el ca
 
 ![Caso uso especifico](https://user-images.githubusercontent.com/48575992/159916047-11884112-ab77-4893-a5cf-dbace8fc5692.png)
 
+# **Descripción**
+
+Se especifican casos de uso para ayudar a identificar los requisitos funcionales del sistema.
+
+## PDF: [Descripción.pdf](https://github.com/andreyton/CMP/files/8341648/Casos.de.uso.tablas.pdf)
+
+*** 
+
+![image](https://user-images.githubusercontent.com/48575992/159922241-918cc6fa-227d-45d3-9d00-d6523bd006a9.png)
+
+***
+
+![image](https://user-images.githubusercontent.com/48575992/159922318-9b0b1eaa-77d2-4586-afa4-90ed158738e9.png)
 
 # **Diagrama Entidad Relacion**
 
