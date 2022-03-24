@@ -10,7 +10,7 @@ lugar en la nube.
 
 ## **Funcionalidades**
 
-Las funcionalidades principales para el correcto cumplimiento de los requerimientos dados, así como una completa y amena experiencia de usuario:
+Las principales funcionalidades para el correcto cumplimiento de los requerimientos dados, así como una completa y amena experiencia de usuario:
 * Gestionar información para la nube
 * Gestión de contenido multimedial
 * Compartir información
@@ -21,3 +21,10 @@ Las funcionalidades principales para el correcto cumplimiento de los requerimien
 * Gestión de privilegios
 
 ***
+
+## **Autores**
+
+* Fabian Andres Rojas Molina - fabian-rojasm@javeriana.edu.co
+* William Orlando Rodríguez Buitrago - rodriguez_william@javeriana.edu.co
+* Kevin Andres Garzón Ospina - ka_garzon@javeriana.edu.co
+
