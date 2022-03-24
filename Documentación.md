@@ -21,7 +21,7 @@ Diagrama general con los principales requisitos funcionales, se especifica el ca
 
 ![Caso uso especifico](https://user-images.githubusercontent.com/48575992/159916047-11884112-ab77-4893-a5cf-dbace8fc5692.png)
 
-# **Descripción**
+### Descripción casos de uso
 
 Se especifican casos de uso para ayudar a identificar los requisitos funcionales del sistema.
 
